@@ -54,8 +54,7 @@ cd TP1
 python tp1_contrast_correction.py
 ```
 
-### Rapport
-- `rapport_tp1.pdf` : Analyse des méthodes et résultats
+
 
 ## TP2 : Filtres de Réduction de Bruit et Détection de Contours
 
@@ -78,8 +77,7 @@ python tp2_noise_reduction.py      # Filtres de bruit
 python tp2_edge_detection.py       # Détection de contours
 ```
 
-### Rapport
-- `rapport_tp2.pdf` : Analyse comparative des méthodes
+
 
 ## Dépendances
 
