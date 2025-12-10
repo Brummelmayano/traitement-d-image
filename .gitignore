@@ -1,0 +1,35 @@
+# Résultats générés
+**/results/
+*.pdf
+
+# Fichiers temporaires LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tex
+# Environnements virtuels
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
