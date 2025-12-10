@@ -94,16 +94,6 @@ python tp2_edge_detection.py       # Détection de contours
 pip install opencv-python numpy matplotlib
 ```
 
-## Compilation des Rapports
-
-```bash
-# TP1
-cd TP1 && pdflatex rapport_tp1.tex
-
-# TP2
-cd TP2 && pdflatex rapport_tp2.tex
-```
-
 ## Auteur
 
 DUASENGE MAYANO Brummel
